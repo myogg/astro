@@ -2,19 +2,19 @@
 	{
 		"name": "TimeAPK",
 		"description": "工时管理小工具",
-		"image": "https://github.html.zone/myogg/timeapk",
+		"image": "/assets/projects/timeapk.png",
 		"url": "https://github.com/myogg/timeapk"
 	},
 	{
 		"name": "Astro T9Tio",
 		"description": "另一套 Astro 博客主题",
-		"image": "https://github.html.zone/myogg/astro-t9tio",
+		"image": "/assets/projects/astro-t9tio.png",
 		"url": "https://github.com/myogg/astro-t9tio"
 	},
 	{
 		"name": "Rss-tg",
 		"description": "把 RSS 推送到 Telegram 的机器人",
-		"image": "https://github.html.zone/meektion/Rss-tg",
+		"image": "/assets/projects/rss-tg.png",
 		"url": "https://github.com/meektion/Rss-tg"
 	}
 ]
