@@ -3,10 +3,10 @@ title: "Apple Music Replay 2026 上线：《Choosin’ Texas》登顶年度热�
 date: "2026-12-01 10:00"
 description: "Apple Music 公布 2026 年度排行榜，Ella Langley 的《Choosin’ Texas》成为年度最热门歌曲，并开启全新设计的 Replay 年度回顾。"
 tags: ["Apple Music", "音乐", "年度榜单", "Replay"]
-image: "/images/2026/12/2026-12-01-apple-music-replay-2026.webp"
+image: "https://i.134688.xyz/file/1796123286695_IMG_20261201_185141_999.webp"
 ---
 
-![Apple Music Replay 2026](/images/2026/12/2026-12-01-apple-music-replay-2026.webp)
+![Apple Music Replay 2026](https://i.134688.xyz/file/1796123286695_IMG_20261201_185141_999.webp)
 
 🍏 **Apple Music 年度最热歌曲：《Choosin’ Texas》**
 
