@@ -5,7 +5,7 @@ description: "Anthropic 已关闭 Claude 的一项反欺诈测试，称未读取
 tags: ["Anthropic", "Claude", "隐私", "AI"]
 ---
 
-![Claude 桌面端反欺诈测试]( https://i.134688.xyz/file/1798525906447_IMG_20261229_143049_653.webp )
+![Claude 桌面端反欺诈测试](https://i.134688.xyz/file/1798525906447_IMG_20261229_143049_653.webp)
 
 Anthropic 于 12 月 29 日表示，已更新 Claude 桌面端，移除一项反欺诈测试代码。
 
