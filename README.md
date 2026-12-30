@@ -11,3 +11,7 @@ You can install this theme with the [Astro](https://astro.build) command like so
 ```js
 npm create astro@latest -- --template ccbikai/astro-aria
 ```
+
+## Content Use
+
+Original blog articles and other original works are available for non-commercial sharing, redistribution, and adaptation without a requirement for attribution. Commercial use requires the author's separate permission. Third-party assets and software remain under their respective licenses. See [CONTENT-LICENSE.md](CONTENT-LICENSE.md).
