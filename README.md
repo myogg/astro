@@ -14,4 +14,4 @@ npm create astro@latest -- --template ccbikai/astro-aria
 
 ## Content Use
 
-Original blog articles and other original works are available for non-commercial sharing, redistribution, and adaptation without a requirement for attribution. Commercial use requires the author's separate permission. Third-party assets and software remain under their respective licenses. See [CONTENT-LICENSE.md](CONTENT-LICENSE.md).
+Original articles and other original works by the author are governed by **JX NC 1.0 — Jiang Xiaoxiao NonCommercial 1.0（姜小小非商业性使用 1.0 许可协议）**. They may be read, copied, reposted, shared, and distributed for non-commercial purposes without attribution or a source citation. **Commercial use is prohibited.** Third-party assets and software remain under their respective licenses. See [CONTENT-LICENSE.md](CONTENT-LICENSE.md).
